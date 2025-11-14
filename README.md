@@ -1,7 +1,6 @@
 # RAG-Orchestrator
 
-A professional-grade workflow for Retrieval-Augmented Generation (RAG) combining **LangChain**, **LangGraph**, and **Transformers**.  
-Includes keyword extraction, dynamic knowledge retrieval, query rewriting, ranking, prompt construction, task routing, and embeddings management.
+RAG-Orchestrator is a project demonstrating Retrieval-Augmented Generation (RAG) workflows using LangChain, LangGraph, and Transformers. It processes large documents, performs semantic search, multi-step query handling, and includes Streamlit demos for interactive exploration.
 
 Used real knowledge reports from mckinsey
 
