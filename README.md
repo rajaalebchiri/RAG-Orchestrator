@@ -24,6 +24,11 @@ Four workflow diagrams:
    It processes a McKinsey Technology Trends report (100+ pages), splits it into manageable chunks, generates multiple query variations, retrieves relevant context from a Chroma vector store, constructs prompts, detects task type, routes to the appropriate agent, and returns answers while storing new embeddings.
    This workflow is ideal as a foundation RAG pipeline, showcasing PDF processing, vector search, and multi-agent orchestration before adding advanced features like iterative reranking or hybrid retrieval.
 
+   
+   Streamlit version
+   ![alt text](./images/2.png)
+   ![alt text](./images/1.png)
+
 2. LangGraph Basic
 3. LangChain + Senior-Level Concepts
 4. LangGraph + Senior-Level Concepts

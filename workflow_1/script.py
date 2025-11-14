@@ -133,13 +133,13 @@ prompt = (
 
 agent = create_agent(model, tools, system_prompt=prompt)
 
-query = (
-    "What is the most popular trend in 2025?\n\n"
-    "Once you get the answer, look up common extensions of that method."
-)
+# query = (
+#     "What is the most popular trend in 2025?\n\n"
+#     "Once you get the answer, look up common extensions of that method."
+# )
 
-for event in agent.stream(
-    {"messages": [{"role": "user", "content": query}]},
-    stream_mode="values",
-):
-    event["messages"][-1].pretty_print()
+# for event in agent.stream(
+#     {"messages": [{"role": "user", "content": query}]},
+#     stream_mode="values",
+# ):
+#     event["messages"][-1].pretty_print()
